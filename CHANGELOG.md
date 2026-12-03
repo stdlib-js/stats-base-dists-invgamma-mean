@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-03)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`0ebc1f0`](https://github.com/stdlib-js/stdlib/commit/0ebc1f05ac20f2fa6cb7e0d3dcaf41d06cc3c6e2) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/mean` [(#17086)](https://github.com/stdlib-js/stdlib/pull/17086) _(by Kartik)_
 -   [`d5b5117`](https://github.com/stdlib-js/stdlib/commit/d5b511716a4d3d5937ae30351532753aea78d404) - **test:** migrate `stats/base/dists/invgamma/mean` to ULP-based assertions [(#14236)](https://github.com/stdlib-js/stdlib/pull/14236) _(by Athan Reines)_
 -   [`a103b47`](https://github.com/stdlib-js/stdlib/commit/a103b474ac08bc97bfdeac4674230abc02d17ae5) - **docs:** fix descriptions [(#13696)](https://github.com/stdlib-js/stdlib/pull/13696) _(by Philipp Burckhardt)_
 -   [`8df3c50`](https://github.com/stdlib-js/stdlib/commit/8df3c505604130c2c0cdf20814d2126c9ef58e69) - **docs:** fix parameter descriptions and update spacing [(#13671)](https://github.com/stdlib-js/stdlib/pull/13671) _(by Philipp Burckhardt)_
@@ -30,9 +31,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 -   Lokesh Ranjan
 -   Philipp Burckhardt
 
